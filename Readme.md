@@ -6,6 +6,33 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Browse project" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#original-project-documentation"><img alt="Read documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/DSIntern_RestaurantAnalysis_CognifyzTech/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## Technical case study
+
+<p align="center"><img src="docs/technical-experiment-map.svg" width="100%" alt="Restaurant Intelligence & Predictive Analytics: technical experiment map"></p>
+
+A three-notebook internship case study covering restaurant rating prediction, consumer preference segmentation and descriptive statistical visualization. The actual notebook code contains mean imputation, numerical feature selection and multiple regression estimators.
+
+[Implementation evidence](#implementation-evidence) · [Validation roadmap](#validation-roadmap) · [Browse notebooks](#project-navigation)
+
+### Implementation evidence
+
+| Competency | Notebook evidence |
+|---|---|
+| **Feature preparation** | ColumnTransformer and SimpleImputer with mean strategy; separate city one-hot encoding demonstration. |
+| **Predictive modelling** | LinearRegression, DecisionTreeRegressor and RandomForestRegressor evaluated using MSE and R². |
+| **Customer preference analysis** | Aggregate votes and average ratings by cuisine; rank the leading groups. |
+| **Visualization** | Rating distributions, KDE, cuisine and city comparison charts. |
+
+### Validation roadmap
+
+Dataset.csv is referenced but not included in the inspected repository root. The predictive notebook fits preprocessing before splitting and demonstrates categorical encoding separately; move all transformations inside a train-only Pipeline and audit rating leakage before interpreting model performance. No new business impact or deployment is claimed.
+
+### Technical competencies and keywords
+
+Business Analytics, Predictive Analytics, Exploratory Data Analysis, Feature Engineering, Data Imputation, ColumnTransformer, One-Hot Encoding, Regression Analysis, Decision Trees, Random Forest, Ensemble Learning, Consumer Preference Segmentation, Aggregation, Kernel Density Estimation, MSE, R-squared, Matplotlib, Seaborn.
+
+---
+
 ## Project navigation
 
 Restaurant ratings · Consumer preferences · Insights.
