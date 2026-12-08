@@ -6,6 +6,33 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Browse project" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#original-project-documentation"><img alt="Read documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/DSIntern_RestaurantAnalysis_CognifyzTech/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## From problem to solution
+
+<p align="center"><img src="assets/cinematic-storyboard.svg" width="100%" alt="Understand what drives restaurant ratings. — conceptual three-stage walkthrough"></p>
+
+### The problem
+
+A restaurant dataset can contain missing values and multiple signals of popularity. Ratings and vote counts answer different business questions.
+
+### The solution
+
+The internship notebooks demonstrate numerical imputation, regression comparisons, grouped vote and rating summaries, histograms and KDE visualizations. They do not establish causal drivers of ratings.
+
+### Understand the implementation
+
+| Component | Technical explanation |
+|---|---|
+| **Preparation** | Mean imputation via ColumnTransformer; separate city encoding example. |
+| **Modelling** | LinearRegression, DecisionTreeRegressor and RandomForestRegressor; MSE and R². |
+| **Analytics** | Group by cuisine or city; rank counts and average ratings. |
+| **Limitations** | Dataset.csv is absent at repository root; move preprocessing inside train-only Pipeline and inspect leakage. |
+
+<p align="center"><a href="Cognifyz%27s%20%20Data%20Science%20Project%20Level%203%20%28Task%201%29-checkpoint.ipynb"><img alt="Regression notebook" src="https://img.shields.io/badge/Regression%20notebook-0f766e?style=for-the-badge"></a> <a href="#project-navigation"><img alt="Project navigation" src="https://img.shields.io/badge/Project%20navigation-315ca8?style=for-the-badge"></a></p>
+
+*The illustrated tables and charts use no actual restaurant data or business impact claims.*
+
+---
+
 ## Technical case study
 
 <p align="center"><img src="docs/technical-experiment-map.svg" width="100%" alt="Restaurant Intelligence & Predictive Analytics: technical experiment map"></p>
