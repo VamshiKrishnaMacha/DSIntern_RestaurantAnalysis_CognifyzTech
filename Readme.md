@@ -1,3 +1,35 @@
+<p align="center"><img src="docs/portfolio-banner.svg" alt="Restaurant Data Analytics — project workflow" width="100%"></p>
+<p align="center">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-0f3452?style=for-the-badge">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0f3452?style=for-the-badge">
+  <img alt="Data Analytics" src="https://img.shields.io/badge/Data%20Analytics-0f3452?style=for-the-badge">
+</p>
+<p align="center"><a href="#project-navigation"><img alt="Browse project" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#original-project-documentation"><img alt="Read documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/DSIntern_RestaurantAnalysis_CognifyzTech/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
+
+## Project navigation
+
+Restaurant ratings · Consumer preferences · Insights.
+
+[Cognifyz's  Data Science Project Level 3 (Task 1)-checkpoint](Cognifyz%27s%20%20Data%20Science%20Project%20Level%203%20(Task%201)-checkpoint.ipynb) · [Cognifyz's  Data Science Project Level 3 (Task 2)-checkpoint](Cognifyz%27s%20%20Data%20Science%20Project%20Level%203%20(Task%202)-checkpoint.ipynb) · [Cognifyz's  Data Science Project Level 3 (Task 3)-checkpoint](Cognifyz%27s%20%20Data%20Science%20Project%20Level%203%20(Task%203)-checkpoint.ipynb)
+
+```mermaid
+flowchart LR
+ A["Restaurant data"] --> B["Exploration"] --> C["Insights"]
+```
+
+<details open><summary><b>Repository map — selected files</b></summary>
+
+```text
+├── Cognifyz's  Data Science Project Level 3 (Task 1)-checkpoint.ipynb
+├── Cognifyz's  Data Science Project Level 3 (Task 2)-checkpoint.ipynb
+└── Cognifyz's  Data Science Project Level 3 (Task 3)-checkpoint.ipynb
+```
+</details>
+
+**Keywords:** Jupyter · Python · Data Analytics · Restaurant data · Exploration · Insights
+
+## Original project documentation
+
 # Data Science Internship at Cognifyz Technologies
 
 **Duration:** December 2023 - January 2024  
@@ -36,3 +68,4 @@ Explore my internship project repository at Cognifyz Technologies, focusing on r
 My internship at Cognifyz Technologies was an enriching experience that allowed me to apply my data science skills in a real-world setting. I am grateful for the opportunity to contribute to impactful analytics projects and further my professional development in the field of data science.
 
 **Tags:** #DataScience #Innovation #CognifyzTechnologies #ImpactfulAnalytics
+
